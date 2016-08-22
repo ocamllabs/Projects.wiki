@@ -1,0 +1,26 @@
+# Projects 2016-2017
+
+## [ICFP](https://github.com/ocamllabs/Core/wiki/ICFP-2016) 18 Sep - 24 Sep  
+Details of workshops, talks, abstracts and arr/dep dates of those attending.
+
+## [Platform](https://github.com/ocamllabs/platform/wiki)  
+Notes on Platform progress.
+
+## [Multicore](https://github.com/ocamllabs/ocaml-multicore/wiki)
+
+## Macros  
+[Internship progress](https://github.com/ocamllabs/internal/wiki/Intern-2016-Oliver-Nicole) and [proposal](https://github.com/ocamllabs/Core/blob/master/Macros%20internship%20progress%20and%20proposal.pdf).
+
+## OPAM 2.0    
+* [Wishlist](https://github.com/ocamllabs/Core/issues/1)
+* [Main structural changes](https://github.com/ocamllabs/Core/blob/master/OCaml%20Workshop%202016%20Abstracts/OCaml%20Platform%20Abstract%202016.pdf)
+
+## Databox
+
+## [Mirage](https://github.com/mirage/mirage)
+
+# Teaching
+
+## RWO
+
+## ocaml.org
