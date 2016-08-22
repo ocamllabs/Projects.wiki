@@ -20,6 +20,10 @@ Notes on Platform progress.
 [Olivier Nicole's internship notes](https://github.com/ocamllabs/Projects/wiki/Macros-Internship:-Olivier-Nicole)    
 [Future work proposal](https://github.com/ocamllabs/Core/blob/master/Macros%20internship%20progress%20and%20proposal.pdf)
 
+## LibTLS
+
+## Canopy
+
 ## OPAM 2.0    
 * [Wishlist](https://github.com/ocamllabs/Core/issues/1)
 * [Main structural changes](https://github.com/ocamllabs/Core/blob/master/OCaml%20Workshop%202016%20Abstracts/OCaml%20Platform%20Abstract%202016.pdf)
