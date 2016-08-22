@@ -14,7 +14,8 @@ Notes on Platform progress.
 [Romain Calascibetta's internship notes](https://github.com/ocamllabs/Projects/wiki/Mr-Mime-Internship:-Romain-Calascibetta)
 
 ## Macros  
-[Internship progress](https://github.com/ocamllabs/internal/wiki/Intern-2016-Oliver-Nicole) and [proposal](https://github.com/ocamllabs/Core/blob/master/Macros%20internship%20progress%20and%20proposal.pdf).
+[Olivier Nicole's internship notes](https://github.com/ocamllabs/Projects/wiki/Macros-Internship:-Olivier-Nicole) 
+[Future work proposal](https://github.com/ocamllabs/Core/blob/master/Macros%20internship%20progress%20and%20proposal.pdf)
 
 ## OPAM 2.0    
 * [Wishlist](https://github.com/ocamllabs/Core/issues/1)
