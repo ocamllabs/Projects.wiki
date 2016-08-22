@@ -8,7 +8,7 @@ Notes on Platform progress.
 
 ## [Multicore](https://github.com/ocamllabs/ocaml-multicore/wiki)
 
-## [Mr Mime](https://github.com/oklm-wsh/MrMime)  
+## [Email parsing with Mr Mime](https://github.com/oklm-wsh/MrMime)  
 [ICFP abstract](https://github.com/ocamllabs/Core/blob/master/OCaml%20Workshop%202016%20Abstracts/Mr%20Mime%20Abstract%202016.pdf)  
 [Documentation](http://oklm-wsh.github.io/MrMime/)   
 [Romain Calascibetta's internship notes](https://github.com/ocamllabs/Projects/wiki/Mr-Mime-Internship:-Romain-Calascibetta)
